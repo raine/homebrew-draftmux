@@ -1,6 +1,6 @@
 cask "draftmux" do
-  version "0.8.0"
-  sha256 "b4c5498f1b3405401cf00d78ba064cbd8578668881c719e10ff19cfb40e97e6b"
+  version "0.9.0"
+  sha256 "db8b1efe11aaeedaece36029a6c8ae9eab2fdad031a736d475d2b5727a53a73b"
 
   url "https://github.com/raine/draftmux/releases/download/v#{version}/Draftmux-#{version}-arm64.dmg"
   name "Draftmux"
