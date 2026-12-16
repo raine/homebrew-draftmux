@@ -1,8 +1,8 @@
 cask "draftmux" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.10.0"
-  sha256 arm: "e3f8a58a16cfd7528186f48d98a03ace8003e146b2a65dc1cc6f216160787255", intel: "f2d88b1c469715fdc9e55d4cd82fa5661bf66c4ca6c603e78f5d50345627f6a7"
+  version "0.10.1"
+  sha256 arm: "f648f0a14f0a83fc063340e54fda3dde7b15f951a1e863ee8010cdae38932357", intel: "65ab7bc5e7936e9e6389ec8239c77eea1361dc58e768ffc2cfb77122bcdb42f8"
 
   url "https://github.com/raine/draftmux/releases/download/v#{version}/Draftmux-#{version}-#{arch}.dmg"
   name "Draftmux"
